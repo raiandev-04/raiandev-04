@@ -51,6 +51,9 @@ Projeto para praticar operações de cadastro, consulta, edição e exclusão de
 Projeto desenvolvido como trabalho final do curso Técnico em Análise e Desenvolvimento de Sistemas.
 
 > Novos projetos serão adicionados conforme avanço nos estudos e desenvolvimento das minhas habilidades.
+>
+> 📌 Sistema Caixa
+Projeto utilizado para ser colocado todas as funcionalidades aprendidas em pratica na linguagem python.
 
 ---
 

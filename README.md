@@ -4,7 +4,7 @@
 
 🎓 Graduando Analise Desenvolvimento de Sistemas.
 
-💼 Possuo experiência de 1 ano em suporte de TI na Reitoria do Instituto Federal da Bahia (IFBA), atuando no atendimento e resolução de demandas técnicas.
+💼 Possuo experiência em suporte de TI, atuando no atendimento, infraestrutura, redes e resolução de demandas técnicas.
 
 💻 Atualmente estou direcionando meus estudos para o desenvolvimento backend, consolidando meus conhecimentos em Python e SQL, além de desenvolver projetos práticos com HTML, CSS e JavaScript para fortalecer minha base em desenvolvimento web.
 

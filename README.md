@@ -41,7 +41,7 @@
 
 ## 📂 Projetos em destaque
 
-### 📌 Sistema de Chamados Técnicos
+### 📌 Sistema de Chamados Técnicos(https://github.com/raiandev-04/Chamado-Tecnico)
 Sistema desenvolvido para gerenciamento de solicitações de suporte técnico.
 
 ### 📌 CRUD de Cadastros

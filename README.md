@@ -44,7 +44,7 @@
 ### 📌 Sistema de Chamados Técnicos(https://github.com/raiandev-04/Chamado-Tecnico)
 Sistema desenvolvido para gerenciamento de solicitações de suporte técnico.
 
-### 📌 CRUD de Cadastros
+### 📌 CRUD de Cadastros(https://github.com/raiandev-04/CRUD)
 Projeto para praticar operações de cadastro, consulta, edição e exclusão de registros.
 
 ### 📌 Projeto de Conclusão de Curso

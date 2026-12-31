@@ -47,12 +47,10 @@ Sistema desenvolvido para gerenciamento de solicitações de suporte técnico.
 ### 📌 CRUD de Cadastros(https://github.com/raiandev-04/CRUD)
 Projeto para praticar operações de cadastro, consulta, edição e exclusão de registros.
 
-### 📌 Projeto de Conclusão de Curso
+### 📌 Projeto de Conclusão de Curso(https://github.com/raiandev-04/TCC)
 Projeto desenvolvido como trabalho final do curso Técnico em Análise e Desenvolvimento de Sistemas.
 
-> Novos projetos serão adicionados conforme avanço nos estudos e desenvolvimento das minhas habilidades.
->
-> 📌 Sistema Caixa
+>## 📌 Sistema Caixa(https://github.com/raiandev-04/sistema-caixa)
 Projeto utilizado para ser colocado todas as funcionalidades aprendidas em pratica na linguagem python.
 
 ---
